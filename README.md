@@ -1,14 +1,22 @@
-# Lalalala Pipipipi for Codex
+# Lalalala Pipipipi Meme Generator for Codex
 
-**내 오시를 귀여운 라라라라 삐삐삐삐 밈으로.**
-
-버튜버 팬이 좋아하는 오시의 캐릭터 이미지 한 장으로 짧은 애니메이션을 만드는 프로젝트입니다. Codex에 **GitHub 링크, 캐릭터 이미지, 프롬프트**를 주면 포즈 제작부터 검수와 출력까지 이어서 진행합니다.
+캐릭터 이미지 한 장으로 라라라라 삐삐삐삐 밈을 만들어 보세요. Codex에서 MP4와 반복 GIF로 출력할 수 있습니다.
 
 **한국어** · [English](docs/en/README.md) · [日本語](docs/ja/README.md) · [简体中文](docs/zh-CN/README.md)
 
-[빠른 시작](#빠른-시작) · [실제 출력물](#실제-출력물) · [제작 가이드](docs/ko/guide.md) · [출처와 저작권](#출처와-저작권)
+[실제 출력물](#실제-출력물) · [빠른 시작](#빠른-시작) · [제작 가이드](docs/ko/guide.md) · [출처와 저작권](#출처와-저작권)
 
 ---
+
+## 실제 출력물
+
+| 입력 이미지 1장 | 실제 출력물 |
+| :---: | :---: |
+| ![입력 이미지로 첨부한 독케익(dogcake) 캐릭터](./assets/demo/dogcake-input.png) | ![첨부 이미지를 바탕으로 제작한 반복 GIF](./assets/demo/lalalala-pipipipi.gif) |
+
+**GIF 제작 환경** · ChatGPT Plus 요금제에서 GPT-6.2 Sol Medium을 사용했습니다.
+
+**캐릭터 디자인 출처** · 대한민국 버추얼 스트리머 **독케익(dogcake)**의 캐릭터 디자인을 참고했습니다. [독케익 치지직 채널](https://chzzk.naver.com/b68af124ae2f1743a1dcbf5e2ab41e0b) · [출력 GIF 열기](./assets/demo/lalalala-pipipipi.gif)
 
 ## 빠른 시작
 
@@ -25,16 +33,6 @@ MP4와 반복 GIF를 출력해줘. MP4에는 첨부 음원을 우선 사용하�
 ```
 
 이미지 생성이 가능한 Codex 환경과 Python 3.10 이상, [`uv`](https://docs.astral.sh/uv/), [FFmpeg](https://ffmpeg.org/)가 필요합니다. 기본 음원은 `assets/audio/reference-audio.wav`에 있습니다. 사용할 음원이 없으면 무음 MP4와 반복 GIF를 출력합니다. [오디오 준비 방법](assets/audio/README.md)
-
-## 실제 출력물
-
-| 입력 이미지 1장 | 실제 출력물 |
-| :---: | :---: |
-| ![입력 이미지로 첨부한 독케익(dogcake) 캐릭터](./assets/demo/dogcake-input.png) | ![첨부 이미지를 바탕으로 제작한 반복 GIF](./assets/demo/lalalala-pipipipi.gif) |
-
-**GIF 제작 환경** · ChatGPT Plus 요금제에서 GPT-6.2 Sol Medium을 사용했습니다.
-
-**캐릭터 디자인 출처** · 대한민국 버추얼 스트리머 **독케익(dogcake)**의 캐릭터 디자인을 참고했습니다. [독케익 치지직 채널](https://chzzk.naver.com/b68af124ae2f1743a1dcbf5e2ab41e0b) · [출력 GIF 열기](./assets/demo/lalalala-pipipipi.gif)
 
 ## Codex가 하는 일
 
