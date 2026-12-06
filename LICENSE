@@ -1,0 +1,63 @@
+MIT License (Code, Documentation, and Configuration Only)
+
+Copyright (c) 2026 KIM, HANJOO (sevendays52)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+SCOPE AND EXCLUSION OF THIRD-PARTY ASSETS
+================================================================================
+
+1. Covered by the MIT License ("the Software"):
+   The MIT License above applies ONLY to the original source code, pipeline
+   scripts, preset/motion JSON files, localization catalogs, tests, and
+   written documentation authored for this repository (including `pipeline.py`,
+   `motion_tracks.py`, `presets/`, `locales/`, `tests/`, `docs/`, `AGENTS.md`,
+   `CONTRIBUTING.md`, and `README.md`).
+
+2. Excluded Third-Party Assets (`assets/`):
+   The MIT License does NOT apply to any third-party audiovisual media,
+   characters, music, or demonstration assets bundled in `assets/`, including:
+
+   - `assets/reference/source/reference.mov`
+     Reference edit used for frame timing and pose extraction, based on a
+     Bilibili video (BV1CGn36xEhL) by 心月狐の御者 featuring Aemeath from
+     *Wuthering Waves* (Kuro Games).
+   - `assets/audio/reference-audio.wav`
+     Audio track extracted from `reference.mov`, containing the song
+     "Matasaburō" (又三郎) by Yorushika (ヨルシカ).
+   - `assets/demo/dogcake-input.png` and `assets/demo/lalalala-pipipipi.gif`
+     Demonstration input image and rendered example referencing the character
+     design of virtual streamer dogcake (독케익).
+
+   All copyrights, trademarks, and neighboring rights in these third-party
+   materials belong exclusively to their respective rights holders. These files
+   are included solely for non-commercial technical reference and pipeline
+   demonstration. Nothing in this repository grants you any license, right, or
+   permission to use, copy, modify, distribute, or monetize those third-party
+   assets—you are solely responsible for ensuring your use and any outputs you
+   generate comply with applicable laws and each rights holder's guidelines
+   (such as Kuro Games' fan creation guidelines and applicable music or
+   creator rights).
+
+3. Removal Requests:
+   If you are a rights holder (or authorized representative) of any third-party
+   material included in this repository and wish to request its removal or
+   modification, please open an issue in this repository or contact the
+   maintainer directly, and the material will be removed promptly.

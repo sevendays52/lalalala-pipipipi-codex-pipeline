@@ -1,0 +1,70 @@
+{
+  "style": "Use the drawing style and composition of the actual source frame. In the megaphone scene, compare the low slanted eye line, rounded upper eyelids, small catchlights, simple irises, and flat mouth. Use broad color shapes and soft colored lines for the hair and clothes. Keep the head size, torso crop, and foreground prop scale. Omit arms and sleeves on detached hands. Use a fixed square view with a pure black (#000000) background.",
+  "character_design": "Describe only the hair shape and color, eye color, clothing, and accessories from the upload. For the full-video pilot, use only frame-000.png from references --motion megaphone as the visual input. In later scenes, use the matching source first and the checked pilot as a second image for character consistency.",
+  "motions": {
+    "megaphone": {
+      "direction": "Place a round hand and megaphone on the left of the frame. Show the mouth shapes and megaphone heights in the sheet. Leave a visible gap between the small body and the hand in front of the megaphone.",
+      "poses": {
+        "mouth_closed": "Closed mouth, low megaphone",
+        "mouth_small": "Slightly open mouth",
+        "mouth_open": "Wide-open mouth, raised megaphone"
+      }
+    },
+    "bell": {
+      "direction": "Place a round hand holding a bell to the left of the small body. The hand and bell float with no visible arm or sleeve. Keep the head and body silhouettes aligned as the bell changes position.",
+      "poses": {
+        "outward": "Bell swung outward",
+        "upright": "Head and bell upright",
+        "inward": "Bell closer to the face"
+      }
+    },
+    "button": {
+      "direction": "Place a red button near x=25%, y=80% in the lower left. Keep the base and face aligned in both poses. Lower the cap when the small hand makes contact from above. Match the crop around the hand to the reference.",
+      "poses": {
+        "raised": "Finger raised, cap up",
+        "pressed": "Finger down, cap depressed"
+      },
+      "overlays": {
+        "press_highlight": "A small pink sheen or sparkle for the pressed red button. Transparent PNG."
+      }
+    },
+    "lightsticks": {
+      "direction": "Draw the eyes squeezed shut in a smile and a round hand on each side holding a differently colored lightstick. Each hand grips its handle. Match the head and hand heights and angles to the reference pose.",
+      "poses": {
+        "center": "Front-facing with both lightsticks upright",
+        "lean_left": "Leaning toward screen left",
+        "lean_right": "Leaning toward screen right"
+      }
+    },
+    "head_pat": {
+      "direction": "Close the eyes gently and lower the head slightly. Draw the character alone on the sheet. Prepare the floating white glove above the crown and the hearts on both sides as separate PNGs.",
+      "poses": {
+        "open_mouth": "Eyes closed, mouth open",
+        "smile": "Eyes closed, small smile"
+      },
+      "overlays": {
+        "pat_hand": "One rounded white cartoon glove at a three-quarter angle. Black outline and a closed silhouette without an arm or sleeve. Transparent PNG.",
+        "heart": "One pink or red cartoon heart with a soft highlight. Square transparent PNG."
+      }
+    },
+    "67": {
+      "direction": "Refer to about 0:03–0:05 in the Bilibili clip. Draw one front-facing pose with a large head, small body, open eyes, and a slight smile on black. Center the face and body and leave room beside both cheeks for the props. Keep the sheet free of hands and digits. Draw the yellow 6 and its hand on the left and the pink 7 and its hand on the right as separate layers.",
+      "poses": {
+        "base": "Front view, eyes open, small smile, body without hands or props"
+      },
+      "overlays": {
+        "six_hand": "An upright, thick, rounded yellow 6 above a small upturned round palm. Keep a short gap between hand and digit. Omit the arm and sleeve. Transparent PNG with only the hand and digit.",
+        "seven_hand": "An upright, thick, rounded pink 7 above a small upturned round palm. Match the 6 layer's digit size, hand size, and gap. Omit the arm and sleeve. Transparent PNG with only the hand and digit."
+      }
+    },
+    "glasses_wave": {
+      "direction": "Draw one front-facing pose with red-rimmed glasses and cat ears. Keep the eyes, expression, head, glasses, and torso fixed throughout the final scene. Draw the yellow waving hand below the right cheek as a separate transparent overlay.",
+      "poses": {
+        "eyes_open": "Front view, eyes open, fixed pose without the hand"
+      },
+      "overlays": {
+        "wave_glove": "Draw only the round yellow hand on a transparent PNG. Omit the arm and sleeve, round off the base of the hand, and keep the fingers consistent. The renderer pivots the hand from the base of the palm."
+      }
+    }
+  }
+}

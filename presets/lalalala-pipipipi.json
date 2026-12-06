@@ -1,0 +1,512 @@
+{
+  "fps": 30,
+  "width": 480,
+  "height": 480,
+  "reference_frames": 590,
+  "reference_url": "https://www.bilibili.com/video/BV1CGn36xEhL/",
+  "style": "실제 원본 프레임과 같은 구도와 그림체로 그린다. 메가폰의 낮고 기울어진 눈높이, 둥근 윗눈꺼풀, 작은 점광과 단순한 홍채, 납작한 입을 대조한다. 머리와 옷은 큰 색면과 부드러운 유색 선으로 그린다. 원본의 머리 크기, 상반신 잘림과 전경 소품 크기를 유지한다. 떨어져 있는 손은 팔과 소매를 생략한다. 순검정(#000000) 배경의 고정된 정사각형 화면.",
+  "character_design": "첨부 이미지의 머리 형태·색, 눈 색, 의상과 액세서리만 글로 정리한다. 전체판 시범 컷은 references --motion megaphone으로 추출한 frame-000.png만 시각 참조로 사용한다. 후속 장면은 대응 원본을 첫 이미지로, 검수한 시범 컷을 캐릭터 일관성 확인용 두 번째 이미지로 사용한다.",
+  "motions": {
+    "megaphone": {
+      "name": "메가폰",
+      "direction": "화면 왼쪽에 둥근 손과 메가폰을 둔다. 시트는 입 모양과 메가폰 높이를 보여준다. 원본처럼 작은 몸통과 메가폰 앞의 손 사이를 비워 둔다.",
+      "poses": [
+        {
+          "id": "mouth_closed",
+          "description": "입 다묾 · 메가폰 낮게",
+          "reference_frame": 27
+        },
+        {
+          "id": "mouth_small",
+          "description": "입 작게 벌림",
+          "reference_frame": 0
+        },
+        {
+          "id": "mouth_open",
+          "description": "입 크게 벌림 · 메가폰 높게",
+          "reference_frame": 9
+        }
+      ]
+    },
+    "bell": {
+      "name": "노란 종",
+      "direction": "작은 몸통 왼쪽에 종을 쥔 둥근 손을 배치한다. 원본에서는 팔과 소매 없이 손과 종이 떠 있다. 몸통과 머리의 실루엣을 맞추고 종의 위치를 바꾼다.",
+      "poses": [
+        {
+          "id": "outward",
+          "description": "종을 바깥쪽으로",
+          "reference_frame": 98
+        },
+        {
+          "id": "upright",
+          "description": "고개와 종을 세움",
+          "reference_frame": 80
+        },
+        {
+          "id": "inward",
+          "description": "종을 얼굴 가까이",
+          "reference_frame": 86
+        }
+      ]
+    },
+    "button": {
+      "name": "빨간 버튼",
+      "direction": "화면 왼쪽 아래 x=25%, y=80% 부근에 빨간 버튼을 둔다. 두 포즈에서 받침대와 얼굴 위치를 맞춘다. 작은 손이 위에서 버튼에 닿을 때 버튼 캡이 낮아진다. 손 주변의 잘린 구도를 원본에 맞춘다.",
+      "poses": [
+        {
+          "id": "raised",
+          "description": "손가락 위 · 버튼 올라옴",
+          "reference_frame": 166
+        },
+        {
+          "id": "pressed",
+          "description": "손가락 아래 · 버튼 눌림",
+          "reference_frame": 159
+        }
+      ],
+      "overlays": {
+        "press_highlight": {
+          "direction": "붉은 버튼을 눌렀을 때 나타나는 작은 분홍빛 광택 또는 반짝임. 배경 투명 PNG.",
+          "required": false
+        }
+      },
+      "layers": {
+        "pressed": [
+          {"asset": "press_highlight", "x": 0.22, "y": 0.82, "size": 0.24}
+        ]
+      }
+    },
+    "lightsticks": {
+      "name": "양손 응원봉",
+      "direction": "눈을 웃는 모양으로 꼭 감고 양옆의 둥근 손과 색이 다른 응원봉을 하나씩 그린다. 작은 손은 봉 손잡이를 잡고, 포즈마다 머리와 양손의 높이 및 각도를 원본에 맞춘다.",
+      "poses": [
+        {
+          "id": "center",
+          "description": "정면 · 두 응원봉 세움",
+          "reference_frame": 222
+        },
+        {
+          "id": "lean_left",
+          "description": "화면 왼쪽으로 기울임",
+          "reference_frame": 219
+        },
+        {
+          "id": "lean_right",
+          "description": "화면 오른쪽으로 기울임",
+          "reference_frame": 225
+        }
+      ]
+    },
+    "head_pat": {
+      "name": "머리 쓰다듬기",
+      "direction": "눈을 편하게 감고 고개를 조금 숙인다. 시트에는 캐릭터만 그리며 정수리 위에 떠 있는 흰 장갑과 양옆 하트는 별도 PNG로 준비한다.",
+      "poses": [
+        {
+          "id": "open_mouth",
+          "description": "눈 감음 · 입 벌림",
+          "reference_frame": 363
+        },
+        {
+          "id": "smile",
+          "description": "눈 감음 · 작게 미소",
+          "reference_frame": 367
+        }
+      ],
+      "overlays": {
+        "pat_hand": {
+          "direction": "3/4 각도로 본 둥근 흰 만화 장갑 한 개. 검은 외곽선, 팔이나 소매 없이 완전히 닫힌 실루엣, 투명 배경 PNG.",
+          "required": true
+        },
+        "heart": {
+          "direction": "광택이 살짝 있는 분홍색 또는 빨간색 만화 하트 한 개. 배경이 투명한 정사각형 PNG.",
+          "required": true
+        }
+      },
+      "layers": {
+        "open_mouth": [
+          {
+            "asset": "pat_hand",
+            "x": 0.5,
+            "y": 0.17,
+            "size": 0.26,
+            "rotation": -8
+          }
+        ],
+        "smile": [
+          {
+            "asset": "pat_hand",
+            "x": 0.48,
+            "y": 0.24,
+            "size": 0.26,
+            "rotation": 9
+          },
+          {
+            "asset": "heart",
+            "x": 0.15,
+            "y": 0.6,
+            "size": 0.15,
+            "rotation": 15
+          },
+          {
+            "asset": "heart",
+            "x": 0.82,
+            "y": 0.49,
+            "size": 0.17,
+            "rotation": -10
+          }
+        ]
+      }
+    },
+    "67": {
+      "name": "6·7 손짓",
+      "reference_url": "https://www.bilibili.com/video/BV1CGn36xEhL/",
+      "direction": "비리비리 영상의 약 3~5초를 참고한다. 검은 배경, 정면의 큰 머리와 작은 몸통, 눈을 뜬 작은 미소를 한 자세로 그린다. 얼굴과 몸통은 화면 가운데에 정렬하고 양쪽 볼 옆을 숫자와 손이 오갈 공간으로 남긴다. 몸통 시트에는 손과 숫자를 그리지 않는다. 화면 왼쪽에는 노란 6, 오른쪽에는 분홍 7을 각각 손과 함께 별도 레이어에 그린다.",
+      "poses": [
+        {"id": "base", "description": "정면 · 눈 뜸 · 작은 미소 · 손과 소품이 없는 몸통"}
+      ],
+      "overlays": {
+        "six_hand": {
+          "direction": "둥글고 두꺼운 노란 숫자 6을 똑바로 그리고 그 아래에 작은 둥근 손바닥을 위로 향하게 둔다. 숫자와 손 사이에 짧은 간격을 남긴다. 팔과 소매는 생략한다. 숫자와 손만 있는 배경 투명 PNG.",
+          "required": true
+        },
+        "seven_hand": {
+          "direction": "둥글고 두꺼운 분홍 숫자 7을 똑바로 그리고 그 아래에 작은 둥근 손바닥을 위로 향하게 둔다. 6 레이어와 숫자 크기, 손 크기, 사이 간격을 맞춘다. 팔과 소매는 생략한다. 숫자와 손만 있는 배경 투명 PNG.",
+          "required": true
+        }
+      },
+      "layers": {
+        "base": [
+          {"asset": "six_hand", "x": 0.18, "y": 0.64, "size": 0.45},
+          {"asset": "seven_hand", "x": 0.82, "y": 0.64, "size": 0.45}
+        ]
+      }
+    },
+    "glasses_wave": {
+      "name": "안경 · 고양이 귀",
+      "direction": "붉은 테 안경과 고양이 귀를 쓴 캐릭터를 정면으로 한 장만 그린다. 마지막 장면 내내 눈, 표정, 머리, 안경과 몸통을 고정한다. 화면 오른쪽 볼 아래에서 흔드는 노란 손은 시트에서 빼고 투명 오버레이로 분리한다.",
+      "poses": [
+        {"id": "eyes_open", "description": "정면 · 눈 뜸 · 손을 그리지 않은 고정 포즈", "reference_frame": 502}
+      ],
+      "overlays": {
+        "wave_glove": {
+          "direction": "팔과 소매가 없는 둥근 노란 손만 투명 PNG에 그린다. 밑단을 둥글게 닫고 손가락 형태를 일정하게 유지한다. 렌더러가 손바닥 아래쪽을 축으로 좌우 각도만 바꾼다.",
+          "required": true
+        }
+      },
+      "layers": {
+        "eyes_open": [
+          {"asset": "wave_glove", "x": 0.73, "y": 0.89, "size": 0.19, "pivot": [0.5, 0.82]}
+        ]
+      }
+    }
+  },
+  "scenes": [
+    {
+      "motion": "megaphone",
+      "start": 0,
+      "end": 77,
+      "cues": [
+        [0, "mouth_small"],
+        [1, "mouth_open"],
+        [3, "mouth_small"],
+        [5, "mouth_closed"],
+        [7, "mouth_small"],
+        [8, "mouth_open"],
+        [11, "mouth_small"],
+        [12, "mouth_closed"],
+        [14, "mouth_small"],
+        [16, "mouth_open"],
+        [18, "mouth_small"],
+        [19, "mouth_closed"],
+        [21, "mouth_small"],
+        [23, "mouth_open"],
+        [25, "mouth_small"],
+        [26, "mouth_closed"],
+        [28, "mouth_small"],
+        [30, "mouth_open"],
+        [32, "mouth_small"],
+        [33, "mouth_closed"],
+        [36, "mouth_small"],
+        [37, "mouth_open"],
+        [39, "mouth_small"],
+        [41, "mouth_closed"],
+        [43, "mouth_small"],
+        [44, "mouth_open"],
+        [46, "mouth_small"],
+        [48, "mouth_closed"],
+        [50, "mouth_small"],
+        [51, "mouth_open"],
+        [53, "mouth_small"],
+        [55, "mouth_closed"],
+        [57, "mouth_small"],
+        [58, "mouth_open"],
+        [61, "mouth_small"],
+        [62, "mouth_closed"],
+        [64, "mouth_small"],
+        [66, "mouth_open"],
+        [68, "mouth_small"],
+        [69, "mouth_closed"],
+        [71, "mouth_small"],
+        [73, "mouth_open"],
+        [75, "mouth_small"],
+        [76, "mouth_closed"]
+      ]
+    },
+    {
+      "motion": "67",
+      "start": 77,
+      "end": 153,
+      "cues": [[0, "base"]],
+      "motion_track": "lalalala-67-bounce.json",
+      "alternate": {
+        "motion": "bell",
+        "motion_track": "lalalala-bell-bounce.json",
+        "cues": [
+          [0, "outward"],
+          [1, "inward"],
+          [3, "upright"],
+          [4, "inward"],
+          [6, "outward"],
+          [8, "inward"],
+          [10, "upright"],
+          [12, "inward"],
+          [13, "outward"],
+          [15, "inward"],
+          [17, "upright"],
+          [19, "inward"],
+          [20, "outward"],
+          [22, "inward"],
+          [24, "upright"],
+          [26, "inward"],
+          [27, "outward"],
+          [30, "inward"],
+          [31, "upright"],
+          [33, "inward"],
+          [34, "outward"],
+          [37, "inward"],
+          [39, "upright"],
+          [40, "inward"],
+          [42, "outward"],
+          [44, "inward"],
+          [46, "upright"],
+          [48, "inward"],
+          [49, "outward"],
+          [51, "inward"],
+          [53, "upright"],
+          [55, "inward"],
+          [56, "outward"],
+          [58, "inward"],
+          [60, "upright"],
+          [62, "inward"],
+          [63, "outward"],
+          [66, "inward"],
+          [67, "upright"],
+          [69, "inward"],
+          [70, "outward"],
+          [73, "inward"],
+          [75, "upright"]
+        ]
+      }
+    },
+    {
+      "motion": "button",
+      "start": 153,
+      "end": 216,
+      "cues": [
+        [0, "raised"],
+        [2, "pressed"],
+        [3, "raised"],
+        [6, "pressed"],
+        [8, "raised"],
+        [10, "pressed"],
+        [12, "raised"],
+        [15, "pressed"],
+        [16, "raised"],
+        [19, "pressed"],
+        [21, "raised"],
+        [23, "pressed"],
+        [25, "raised"],
+        [27, "pressed"],
+        [29, "raised"],
+        [32, "pressed"],
+        [33, "raised"],
+        [36, "pressed"],
+        [38, "raised"],
+        [40, "pressed"],
+        [42, "raised"],
+        [45, "pressed"],
+        [46, "raised"],
+        [49, "pressed"],
+        [51, "raised"],
+        [53, "pressed"],
+        [55, "raised"],
+        [57, "pressed"],
+        [59, "raised"],
+        [62, "pressed"]
+      ]
+    },
+    {
+      "motion": "lightsticks",
+      "start": 216,
+      "end": 295,
+      "cues": [
+        [0, "lean_right"],
+        [1, "center"],
+        [2, "lean_left"],
+        [5, "center"],
+        [7, "lean_right"],
+        [10, "center"],
+        [11, "lean_left"],
+        [15, "center"],
+        [17, "lean_right"],
+        [20, "center"],
+        [21, "lean_left"],
+        [24, "center"],
+        [26, "lean_right"],
+        [29, "center"],
+        [30, "lean_left"],
+        [34, "center"],
+        [36, "lean_right"],
+        [39, "center"],
+        [40, "lean_left"],
+        [43, "center"],
+        [45, "lean_right"],
+        [48, "center"],
+        [49, "lean_left"],
+        [53, "center"],
+        [55, "lean_right"],
+        [58, "center"],
+        [59, "lean_left"],
+        [62, "center"],
+        [64, "lean_right"],
+        [67, "center"],
+        [68, "lean_left"],
+        [72, "center"],
+        [74, "lean_right"],
+        [77, "center"],
+        [78, "lean_left"]
+      ]
+    },
+    {
+      "motion": "megaphone",
+      "start": 295,
+      "end": 363,
+      "cues": [
+        [0, "mouth_small"],
+        [1, "mouth_open"],
+        [3, "mouth_small"],
+        [5, "mouth_closed"],
+        [7, "mouth_small"],
+        [8, "mouth_open"],
+        [10, "mouth_small"],
+        [12, "mouth_closed"],
+        [14, "mouth_small"],
+        [15, "mouth_open"],
+        [17, "mouth_small"],
+        [19, "mouth_closed"],
+        [21, "mouth_small"],
+        [22, "mouth_open"],
+        [25, "mouth_small"],
+        [26, "mouth_closed"],
+        [28, "mouth_small"],
+        [30, "mouth_open"],
+        [32, "mouth_small"],
+        [33, "mouth_closed"],
+        [35, "mouth_small"],
+        [37, "mouth_open"],
+        [39, "mouth_small"],
+        [40, "mouth_closed"],
+        [42, "mouth_small"],
+        [44, "mouth_open"],
+        [46, "mouth_small"],
+        [47, "mouth_closed"],
+        [50, "mouth_small"],
+        [51, "mouth_open"],
+        [53, "mouth_small"],
+        [55, "mouth_closed"],
+        [57, "mouth_small"],
+        [58, "mouth_open"],
+        [60, "mouth_small"],
+        [62, "mouth_closed"],
+        [64, "mouth_small"],
+        [65, "mouth_open"],
+        [67, "mouth_small"]
+      ]
+    },
+    {
+      "motion": "head_pat",
+      "start": 363,
+      "end": 437,
+      "cues": [
+        [0, "open_mouth"],
+        [3, "smile"],
+        [6, "open_mouth"],
+        [11, "smile"],
+        [15, "open_mouth"],
+        [20, "smile"],
+        [23, "open_mouth"],
+        [28, "smile"],
+        [32, "open_mouth"],
+        [37, "smile"],
+        [40, "open_mouth"],
+        [45, "smile"],
+        [49, "open_mouth"],
+        [54, "smile"],
+        [58, "open_mouth"],
+        [63, "smile"],
+        [66, "open_mouth"],
+        [71, "smile"]
+      ]
+    },
+    {
+      "motion": "button",
+      "start": 437,
+      "end": 502,
+      "cues": [
+        [0, "raised"],
+        [2, "pressed"],
+        [4, "raised"],
+        [6, "pressed"],
+        [8, "raised"],
+        [10, "pressed"],
+        [13, "raised"],
+        [14, "pressed"],
+        [17, "raised"],
+        [19, "pressed"],
+        [21, "raised"],
+        [23, "pressed"],
+        [26, "raised"],
+        [27, "pressed"],
+        [30, "raised"],
+        [32, "pressed"],
+        [34, "raised"],
+        [36, "pressed"],
+        [38, "raised"],
+        [40, "pressed"],
+        [43, "raised"],
+        [44, "pressed"],
+        [47, "raised"],
+        [49, "pressed"],
+        [51, "raised"],
+        [53, "pressed"],
+        [56, "raised"],
+        [57, "pressed"],
+        [60, "raised"],
+        [62, "pressed"],
+        [64, "raised"]
+      ]
+    },
+    {
+      "motion": "glasses_wave",
+      "start": 502,
+      "end": 580,
+      "cues": [[0, "eyes_open"]],
+      "motion_track": "lalalala-wave.json"
+    },
+    {
+      "motion": "black",
+      "start": 580,
+      "end": 590
+    }
+  ]
+}

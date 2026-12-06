@@ -1,0 +1,16 @@
+/input/
+/workspace/
+/output/
+/assets/audio/*
+!/assets/audio/README.md
+!/assets/audio/reference-audio.wav
+/assets/reference/source/*
+!/assets/reference/source/README.md
+!/assets/reference/source/reference.mov
+/assets/reference/frames/
+/assets/reference/sheets/
+/assets/reference/examples/
+/assets/reference/.prepare.lock
+/.DS_Store
+/.venv/
+__pycache__/
